@@ -1,0 +1,6 @@
+{
+  "name": "Faraday + Matrícula",
+  "description": "Plataforma académica para gestionar el proceso de matrícula de estudiantes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
